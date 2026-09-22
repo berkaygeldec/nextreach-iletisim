@@ -1,0 +1,44 @@
+:root {
+  --ink: #1d2a33;
+  --muted: #5d6b75;
+  --line: #d9e0e5;
+  --brand: #0d5c7d;
+  --urgent: #b3261e;
+  --late: #8a5a00;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink);
+}
+body { margin: 0; background: #f6f8f9; }
+button { font: inherit; cursor: pointer; border: 1px solid var(--line); background: #fff; border-radius: 6px; padding: 0.45rem 0.9rem; }
+button.primary, header.site > button { background: var(--brand); color: #fff; border-color: var(--brand); }
+.muted { color: var(--muted); }
+
+header.site { display: flex; gap: 1rem; align-items: center; padding: 0.8rem 1.5rem; background: #fff; border-bottom: 1px solid var(--line); }
+header.site nav { flex: 1; display: flex; gap: 1rem; }
+header.site nav a { color: var(--muted); text-decoration: none; }
+.brand { color: var(--brand); }
+footer.site { padding: 1.5rem; color: var(--muted); font-size: 0.85rem; text-align: center; }
+
+.hero { max-width: 46rem; margin: 3rem auto 2rem; padding: 0 1.5rem; }
+.hero h1 { font-size: 2.1rem; margin-bottom: 0.5rem; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; max-width: 60rem; margin: 0 auto; padding: 0 1.5rem; }
+.cards article { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 1rem 1.2rem; }
+
+.chat { position: fixed; right: 1.5rem; bottom: 1.5rem; width: min(24rem, calc(100vw - 2rem)); background: #fff; border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 30px rgb(0 0 0 / 0.12); display: flex; flex-direction: column; }
+.chat[hidden] { display: none; }
+.chat header { display: flex; justify-content: space-between; align-items: center; padding: 0.6rem 0.9rem; background: var(--brand); color: #fff; border-radius: 10px 10px 0 0; }
+.chat header button { background: transparent; color: #fff; border: 0; font-size: 1.2rem; }
+.chat-log { height: 20rem; overflow-y: auto; padding: 0.8rem; display: flex; flex-direction: column; gap: 0.4rem; }
+.bubble { margin: 0; padding: 0.5rem 0.7rem; border-radius: 8px; max-width: 85%; line-height: 1.35; }
+.bubble.bot { background: #eef3f6; align-self: flex-start; }
+.bubble.user { background: var(--brand); color: #fff; align-self: flex-end; }
+.chat form { display: flex; gap: 0.4rem; padding: 0.6rem; border-top: 1px solid var(--line); }
+.chat input { flex: 1; font: inherit; padding: 0.45rem; border: 1px solid var(--line); border-radius: 6px; }
+
+.admin main { padding: 1rem 1.5rem; }
+table { width: 100%; border-collapse: collapse; background: #fff; font-size: 0.9rem; }
+th, td { text-align: left; padding: 0.5rem 0.6rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+td.message { max-width: 22rem; color: var(--muted); }
+.badge { display: inline-block; font-size: 0.75rem; padding: 0.1rem 0.45rem; border-radius: 999px; margin-right: 0.25rem; color: #fff; }
+.badge.urgent { background: var(--urgent); }
+.badge.late { background: var(--late); }

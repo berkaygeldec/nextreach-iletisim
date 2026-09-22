@@ -1,0 +1,16 @@
+{
+  "name": "nextreach-iletisim",
+  "version": "1.4.0",
+  "private": true,
+  "description": "NextReach sohbet botu, talep API'si ve Hasat CRM senkronu (Pelikan Endüstri kurulumu)",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning scripts/start.ts",
+    "api": "node --disable-warning=ExperimentalWarning apps/api/src/main.ts",
+    "crm": "node --disable-warning=ExperimentalWarning mock-crm/server.ts",
+    "test": "node --disable-warning=ExperimentalWarning --test \"tests/**/*.test.ts\""
+  }
+}

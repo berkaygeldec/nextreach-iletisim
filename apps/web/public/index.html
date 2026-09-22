@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pelikan Endüstri · Pompa ve vana çözümleri</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site">
+    <strong class="brand">Pelikan Endüstri</strong>
+    <nav><a href="#urunler">Ürünler</a> <a href="#servis">Servis</a></nav>
+    <button type="button" data-open-chat>Bize Ulaşın</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Akışkanı durdurmayan pompa ve vanalar</h1>
+      <p>Santrifüj pompalar, kelebek ve küresel vanalar, yerinde bakım. 1994'ten beri sanayinin yanındayız.</p>
+      <button type="button" class="primary" data-open-chat>Bize Ulaşın</button>
+    </section>
+    <section id="urunler" class="cards">
+      <article><h2>Pompalar</h2><p>Proses, yangın ve atık su hatları için santrifüj ve dalgıç pompalar.</p></article>
+      <article><h2>Vanalar</h2><p>DN50–DN600 kelebek, küresel ve çek valfler; ATEX seçenekleri.</p></article>
+      <article id="servis"><h2>Servis</h2><p>Hafta içi 09:00–18:00 arası teknik destek, yerinde bakım sözleşmeleri.</p></article>
+    </section>
+  </main>
+
+  <aside id="chat" class="chat" hidden aria-label="Sohbet">
+    <header>
+      <span>Pelikan Asistan</span>
+      <button type="button" data-close-chat aria-label="Kapat">×</button>
+    </header>
+    <div class="chat-log" aria-live="polite"></div>
+    <form>
+      <input type="text" autocomplete="off" placeholder="Yazın…" aria-label="Mesajınız">
+      <button type="submit">Gönder</button>
+    </form>
+  </aside>
+
+  <footer class="site">© Pelikan Endüstri · İletişim asistanı NextReach ile çalışır</footer>
+  <script type="module" src="/chat-widget.js"></script>
+</body>
+</html>
