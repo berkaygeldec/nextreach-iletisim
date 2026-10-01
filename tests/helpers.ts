@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import type { DatabaseSync } from 'node:sqlite';
 import { openDatabase } from '../apps/api/src/db.ts';
 
+process.env.LOG_LEVEL = 'silent';
+
 export function freshDb(): DatabaseSync {
   const opened = openDatabase(':memory:');
   assert.ok(opened.ok, 'veritabanı açılamadı');

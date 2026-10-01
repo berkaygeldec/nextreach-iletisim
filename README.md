@@ -12,7 +12,7 @@ npm test           # görünür testler (node:test)
 npm run api        # yalnız API;  npm run crm: yalnız sahte CRM
 ```
 
-Açılış sayfası `http://localhost:3000/`, yönetici listesi `http://localhost:3000/admin.html`. Ortam değişkenleri ve uç noktalar `docs/sozlesme.md`'de.
+Açılış sayfası `http://localhost:3000/`, yönetici listesi `http://localhost:3000/admin.html`. Ortam değişkenleri ve uç noktalar `docs/sozlesme.md`'de; testlerde log'u `LOG_LEVEL=silent` kapatır.
 
 ## Mimari
 

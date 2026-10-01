@@ -11,6 +11,7 @@ function formatValue(value: unknown): string {
 }
 
 function write(level: Level, event: string, fields: Fields = {}): void {
+  if (process.env.LOG_LEVEL === 'silent') return;
   const parts = Object.entries(fields).map(([key, value]) => `${key}=${formatValue(value)}`);
   const line = [now().toISOString(), level, event, ...parts].join(' ');
   if (level === 'INFO') process.stdout.write(line + '\n');
