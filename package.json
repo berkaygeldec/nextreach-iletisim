@@ -11,6 +11,7 @@
     "start": "node --disable-warning=ExperimentalWarning scripts/start.ts",
     "api": "node --disable-warning=ExperimentalWarning apps/api/src/main.ts",
     "crm": "node --disable-warning=ExperimentalWarning mock-crm/server.ts",
-    "test": "node --disable-warning=ExperimentalWarning --test \"tests/**/*.test.ts\""
+    "test": "node --disable-warning=ExperimentalWarning --test \"tests/**/*.test.ts\"",
+    "teslim": "node --disable-warning=ExperimentalWarning scripts/teslim.ts"
   }
 }

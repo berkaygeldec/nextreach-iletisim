@@ -1,0 +1,66 @@
+2026-10-26T06:55:00.004Z INFO api.started port=3000 crm=https://hasat.pelikan.local db=/srv/nextreach/data/nextreach.db sync_ms=5000
+2026-10-26T06:57:41.208Z INFO lead.received name="Levent Acar" email=levent.acar@egeyapi.example phone="+90 555 014 27 63" company="Ege Yapı" message="Yangın pompası bakım teklifi" urgent=false consent=true
+2026-10-26T06:57:41.209Z INFO lead.created id=ld_3f9a1c2b7e10 urgent=false consent=true respond_by=2026-10-27T18:00:00.000Z
+2026-10-26T06:57:45.031Z INFO crm.push lead=ld_3f9a1c2b7e10 status=201 crm_id=hl_10441
+2026-10-26T06:57:47.912Z INFO crm.webhook event=evt_7781 lead=ld_3f9a1c2b7e10 crm_id=hl_10441
+2026-10-26T07:00:02.512Z INFO lead.received name="Elif Sarı" email=elif.sari@akdenizkimya.example phone="+90 555 019 44 10" company="Akdeniz Kimya" message="Kampanyadaki DN100 küresel vana fiyatı nedir?" urgent=false consent=true
+2026-10-26T07:00:02.513Z INFO lead.created id=ld_8c41d07ae259 urgent=false consent=true respond_by=2026-10-27T18:00:00.000Z
+2026-10-26T07:00:05.003Z WARN sync.tick_skipped code=SQLITE_BUSY reason="database is locked"
+2026-10-26T07:00:06.877Z INFO lead.received name="Hakan Öztürk" email=Hakan.Ozturk@MarmaraBoya.example phone="+90 555 031 08 92" company="Marmara Boya" message="Hat değişimi için 4 adet santrifüj pompa" urgent=true consent=true
+2026-10-26T07:00:06.878Z INFO lead.created id=ld_b72e5f9031cd urgent=true consent=true respond_by=2026-10-26T11:00:00.000Z
+2026-10-26T07:00:08.140Z INFO lead.received name="Burcu Aydın" email=burcu.aydin@trakyagida.example phone=- company="Trakya Gıda" message="Kampanya broşürünü gönderir misiniz?" urgent=false consent=false
+2026-10-26T07:00:08.141Z INFO lead.created id=ld_0d6a8e4c1f73 urgent=false consent=false respond_by=2026-10-27T18:00:00.000Z
+2026-10-26T07:00:10.218Z INFO crm.push lead=ld_8c41d07ae259 status=201 crm_id=hl_10442
+2026-10-26T07:00:10.402Z INFO crm.push lead=ld_b72e5f9031cd status=201 crm_id=hl_10443
+2026-10-26T07:00:11.660Z INFO lead.received name="Tolga Erdem" email=tolga.erdem@karadenizenerji.example phone="+90 555 047 61 35" company="Karadeniz Enerji" message="Soğutma suyu hattında vana kaçağı var" urgent=true consent=true
+2026-10-26T07:00:11.661Z INFO lead.created id=ld_e91b3c7d52a8 urgent=true consent=true respond_by=2026-10-26T11:00:00.000Z
+2026-10-26T07:00:12.731Z INFO crm.webhook event=evt_7782 lead=ld_8c41d07ae259 crm_id=hl_10442
+2026-10-26T07:00:13.905Z INFO crm.webhook event=evt_7783 lead=ld_b72e5f9031cd crm_id=hl_10443
+2026-10-26T07:00:14.322Z INFO lead.received name="Seda Koç" email=seda.koc@anadolumetal.example phone="+90 555 052 19 74" company="Anadolu Metal" message="Dalgıç pompa yedek parça" urgent=false consent=true
+2026-10-26T07:00:14.323Z INFO lead.created id=ld_5a0f2e8b9c16 urgent=false consent=true respond_by=2026-10-27T18:00:00.000Z
+2026-10-26T07:00:15.117Z INFO crm.push lead=ld_e91b3c7d52a8 status=201 crm_id=hl_10444
+2026-10-26T07:00:16.090Z INFO lead.received name="Onur Yıldız" email=onur.yildiz@deltaplastik.example phone="+90 555 063 82 01" company="Delta Plastik" message="Servis sözleşmesi yenileme" urgent=false consent=true
+2026-10-26T07:00:16.091Z INFO lead.created id=ld_c3d8417f0e2b urgent=false consent=true respond_by=2026-10-27T18:00:00.000Z
+2026-10-26T07:00:20.244Z INFO crm.push lead=ld_5a0f2e8b9c16 status=201 crm_id=hl_10445
+2026-10-26T07:00:20.391Z INFO crm.push lead=ld_c3d8417f0e2b status=429 crm_id=-
+2026-10-26T07:00:21.508Z INFO lead.received name="Gizem Polat" email=gizem.polat@ozkanlojistik.example phone="+90 555 070 33 48" company="Özkan Lojistik" message="Kampanya: 10 adet kelebek vana DN80" urgent=false consent=true
+2026-10-26T07:00:21.509Z INFO lead.created id=ld_71e9a5b3d40c urgent=false consent=true respond_by=2026-10-27T18:00:00.000Z
+2026-10-26T07:00:23.774Z INFO lead.received name="Serkan Uysal" email=serkan.uysal@baskentkagit.example phone="+90 555 081 56 27" company="Başkent Kağıt" message="Acil: ana besleme pompası durdu" urgent=true consent=true
+2026-10-26T07:00:23.775Z INFO lead.created id=ld_9b2c6f18e7a3 urgent=true consent=true respond_by=2026-10-26T11:00:00.000Z
+2026-10-26T07:00:24.418Z INFO crm.webhook event=evt_7784 lead=ld_e91b3c7d52a8 crm_id=hl_10444
+2026-10-26T07:00:25.130Z INFO crm.push lead=ld_71e9a5b3d40c status=429 crm_id=-
+2026-10-26T07:00:25.288Z INFO crm.push lead=ld_9b2c6f18e7a3 status=201 crm_id=hl_10446
+2026-10-26T07:00:27.902Z INFO lead.received name="Hakan Öztürk" email=hakan.ozturk@marmaraboya.example phone="+90 555 031 08 92" company="Marmara Boya" message="Az önce yazdım, teslim süresini de öğrenebilir miyim?" urgent=true consent=true
+2026-10-26T07:00:27.903Z INFO lead.created id=ld_46fd0a9c3b81 urgent=true consent=true respond_by=2026-10-26T11:00:00.000Z
+2026-10-26T07:00:28.611Z INFO crm.webhook event=evt_7785 lead=ld_5a0f2e8b9c16 crm_id=hl_10445
+2026-10-26T07:00:29.455Z INFO lead.received name="Derya Çınar" email=derya.cinar@egeyapi.example phone="+90 555 092 70 16" company="Ege Yapı" message="Kampanya fiyat listesi" urgent=false consent=true
+2026-10-26T07:00:29.456Z INFO lead.created id=ld_d05e7b2a91fc urgent=false consent=true respond_by=2026-10-27T18:00:00.000Z
+2026-10-26T07:00:30.201Z INFO crm.push lead=ld_46fd0a9c3b81 status=201 crm_id=hl_10447
+2026-10-26T07:00:30.344Z INFO crm.push lead=ld_d05e7b2a91fc status=429 crm_id=-
+2026-10-26T07:00:31.087Z INFO crm.webhook event=evt_7786 lead=ld_9b2c6f18e7a3 crm_id=hl_10446
+2026-10-26T07:00:33.912Z INFO lead.received name="Volkan Tekin" email=volkan.tekin@guneyseramik.example phone="+90 555 015 48 39" company="Güney Seramik" message="Fırın hattı sirkülasyon pompası" urgent=false consent=true
+2026-10-26T07:00:33.913Z INFO lead.created id=ld_2a8c4e6f0d37 urgent=false consent=true respond_by=2026-10-27T18:00:00.000Z
+2026-10-26T07:00:34.440Z INFO crm.webhook event=evt_7787 lead=ld_46fd0a9c3b81 crm_id=hl_10447
+2026-10-26T07:00:35.106Z INFO lead.received name="Nihan Ekinci" email=nihan.ekinci@akdenizkimya.example phone="+90 555 024 91 57" company="Akdeniz Kimya" message="Elif Hanım'ın talebine ek: ATEX sertifikası" urgent=false consent=true
+2026-10-26T07:00:35.107Z INFO lead.created id=ld_f6b1d39e8a20 urgent=false consent=true respond_by=2026-10-27T18:00:00.000Z
+2026-10-26T07:00:35.214Z INFO crm.push lead=ld_2a8c4e6f0d37 status=429 crm_id=-
+2026-10-26T07:00:40.162Z INFO crm.push lead=ld_f6b1d39e8a20 status=201 crm_id=hl_10448
+2026-10-26T07:00:41.027Z INFO crm.webhook event=evt_7788 lead=ld_f6b1d39e8a20 crm_id=hl_10448
+2026-10-26T07:00:41.880Z INFO lead.received name="Elif Sarı" email=elif.sari@akdenizkimya.example phone="+90 555 019 44 10" company="Akdeniz Kimya" message="Bir de DN150 için fiyat alabilir miyim?" urgent=false consent=true
+2026-10-26T07:00:41.882Z INFO lead.merged id=ld_8c41d07ae259 messages=2
+2026-10-26T07:00:44.215Z INFO lead.received name="Cansu Aksoy" email=cansu.aksoy@trakyagida.example phone="+90 555 038 12 66" company="Trakya Gıda" message="CIP hattı için pompa önerisi" urgent=false consent=true
+2026-10-26T07:00:44.216Z INFO lead.created id=ld_8e3a7c05b1d9 urgent=false consent=true respond_by=2026-10-27T18:00:00.000Z
+2026-10-26T07:00:45.005Z WARN crm.webhook_failed event=evt_7788 lead=ld_f6b1d39e8a20 code=SQLITE_CONSTRAINT
+2026-10-26T07:00:45.006Z ERROR http.error code=SQLITE_CONSTRAINT reason="UNIQUE constraint failed: crm_events.event_id"
+2026-10-26T07:00:47.392Z WARN crm.push_failed lead=ld_8e3a7c05b1d9 code=crm_unreachable error="The operation was aborted due to timeout"
+2026-10-26T07:00:49.618Z INFO lead.received name="Kerem Aslan" email=kerem.aslan@marmaraboya.example phone="+90 555 044 27 80" company="Marmara Boya" message="Hakan Bey'in pompa talebi için teknik çizim" urgent=false consent=true
+2026-10-26T07:00:49.619Z INFO lead.created id=ld_1c9f4b7e2a65 urgent=false consent=true respond_by=2026-10-27T18:00:00.000Z
+2026-10-26T07:00:50.412Z INFO crm.push lead=ld_8e3a7c05b1d9 status=201 crm_id=hl_10450
+2026-10-26T07:00:50.588Z INFO crm.push lead=ld_1c9f4b7e2a65 status=201 crm_id=hl_10451
+2026-10-26T07:00:53.710Z INFO crm.webhook event=evt_7790 lead=ld_8e3a7c05b1d9 crm_id=hl_10450
+2026-10-26T07:00:55.902Z INFO crm.webhook event=evt_7791 lead=ld_1c9f4b7e2a65 crm_id=hl_10451
+2026-10-26T07:01:01.335Z INFO crm.webhook event=evt_7789 lead=ld_8e3a7c05b1d9 crm_id=hl_10449
+2026-10-26T07:01:12.477Z INFO lead.received name="Ayten Kurt" email=ayten.kurt@baskentkagit.example phone="+90 555 059 63 21" company="Başkent Kağıt" message="Serkan Bey'in acil talebiyle ilgili: servis ne zaman gelir?" urgent=true consent=true
+2026-10-26T07:01:12.478Z INFO lead.created id=ld_a47d2e90c8b3 urgent=true consent=true respond_by=2026-10-26T11:00:00.000Z
+2026-10-26T07:01:15.208Z INFO crm.push lead=ld_a47d2e90c8b3 status=201 crm_id=hl_10452
+2026-10-26T07:01:18.640Z INFO crm.webhook event=evt_7792 lead=ld_a47d2e90c8b3 crm_id=hl_10452

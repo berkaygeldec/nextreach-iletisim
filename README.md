@@ -9,6 +9,7 @@ Node.js 24 veya üstü yeterli. Çalışma zamanı bağımlılığı yoktur, `np
 ```sh
 npm start          # API (http://localhost:3000) ve sahte Hasat CRM (http://localhost:4010) birlikte
 npm test           # görünür testler (node:test)
+npm run teslim     # teslim ZIP'ini kurar: teslim/teslim.zip
 npm run api        # yalnız API;  npm run crm: yalnız sahte CRM
 ```
 
@@ -35,3 +36,7 @@ Akış: sohbet botu `POST /api/leads` çağırır → talep SQLite'a yazılır (
 1. **Modül sınırında hata fırlatılmaz.** `apps/api/src` altındaki modüllerin dışa açık fonksiyonları `Result` döner (`apps/api/src/shared/result.ts`: `{ ok: true, value } | { ok: false, error }`). Hata, HTTP katmanında duruma çevrilir.
 2. **Saat yalnız `apps/api/src/shared/clock.ts` üzerinden okunur** (`now()`). Testler saati `NEXTREACH_NOW` ortam değişkeniyle (ISO zaman) sabitleyebilir.
 3. **Telefon numarası log'a yazılmaz** (`docs/is-kurallari.md`).
+
+## Çalışma düzeni
+
+Depo `starter` etiketiyle gelir. Değişikliklerinizi bunun üstüne küçük, anlamlı commit'lerle yapın; `npm run teslim` yalnız `starter..HEAD` arasındaki commit'leri paketler. Sözleşmedeki uç noktaları ve dışa aktarılan adları değiştirmeyin. Kimlik doğrulama, yetkilendirme ve webhook imzası bu ödevin kapsamı dışındadır (`TALEPLER.md`, «Kapsam dışı»).
